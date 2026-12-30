@@ -1,0 +1,296 @@
+{
+ "duration": 189.40266666666665,
+ "items": [
+  {
+   "scene": "ph_01_victim_police_tape",
+   "text": "Someone tried to make sure she would never be found.",
+   "photo": "broll/01_victim_police_tape.jpg",
+   "label": "Altantuya Shaariibuu",
+   "type": "say",
+   "start": 0,
+   "end": 3.3066666666666666,
+   "stop": 3.8066666666666666
+  },
+  {
+   "scene": "jungle",
+   "text": "They used military-grade explosives.",
+   "v": "flash",
+   "type": "say",
+   "start": 3.8066666666666666,
+   "end": 6.729333333333333,
+   "stop": 7.429333333333333
+  },
+  {
+   "scene": "pair",
+   "text": "The men convicted of killing her were police officers, trained to protect the country's leaders.",
+   "type": "say",
+   "start": 7.429333333333333,
+   "end": 13.253333333333334,
+   "stop": 14.253333333333334
+  },
+  {
+   "scene": "globe",
+   "text": "Shah Alam, Malaysia. 2006.",
+   "type": "say",
+   "start": 14.253333333333334,
+   "end": 17.794666666666668,
+   "stop": 18.89466666666667
+  },
+  {
+   "scene": "woman",
+   "text": "Her name is Altantuya Shaariibuu. She is twenty-eight, from Mongolia.",
+   "type": "say",
+   "start": 18.89466666666667,
+   "end": 24.441333333333336,
+   "stop": 24.941333333333336
+  },
+  {
+   "scene": "family",
+   "text": "A translator, and a mother of two.",
+   "type": "say",
+   "start": 24.941333333333336,
+   "end": 27.65066666666667,
+   "stop": 28.65066666666667
+  },
+  {
+   "scene": "ph_02_razak_baginda",
+   "text": "In October, she is in Kuala Lumpur, looking for Abdul Razak Baginda, a political analyst close to the Deputy Prime Minister.",
+   "photo": "broll/02_razak_baginda.jpg",
+   "label": "Abdul Razak Baginda\nAcquitted of abetment 2008 \u00b7 Found civilly liable 2026",
+   "type": "say",
+   "start": 28.65066666666667,
+   "end": 38.037333333333336,
+   "stop": 38.937333333333335
+  },
+  {
+   "scene": "gate",
+   "text": "On the nineteenth, she goes to his house.",
+   "v": "wait",
+   "type": "say",
+   "start": 38.937333333333335,
+   "end": 41.732,
+   "stop": 42.332
+  },
+  {
+   "scene": "car",
+   "text": "A private investigator later tells police he saw her taken away in a car.",
+   "type": "say",
+   "start": 42.332,
+   "end": 47.30266666666667,
+   "stop": 47.90266666666667
+  },
+  {
+   "scene": "empty_gate",
+   "text": "She is never seen alive again.",
+   "type": "say",
+   "start": 47.90266666666667,
+   "end": 50.484,
+   "stop": 51.784
+  },
+  {
+   "scene": "ph_04_scene_with_portrait",
+   "text": "Weeks later, in jungle near Subang Dam, police find fragments of bone.",
+   "photo": "broll/04_scene_with_portrait.jpg",
+   "label": "The search site, Shah Alam",
+   "type": "say",
+   "start": 51.784,
+   "end": 57.053333333333335,
+   "stop": 57.653333333333336
+  },
+  {
+   "scene": "dna",
+   "text": "DNA shows they are hers.",
+   "type": "say",
+   "start": 57.653333333333336,
+   "end": 60.23466666666667,
+   "stop": 60.83466666666667
+  },
+  {
+   "scene": "jungle",
+   "text": "News reports say she was shot before the explosives were used.",
+   "v": "quiet",
+   "type": "say",
+   "start": 60.83466666666667,
+   "end": 65.03733333333334,
+   "stop": 66.13733333333333
+  },
+  {
+   "scene": "ph_03_azilah_sirul",
+   "text": "The trail leads to two officers of an elite police unit: Azilah Hadri and Sirul Azhar Umar.",
+   "photo": "broll/03_azilah_sirul.jpg",
+   "label": "Azilah Hadri (left) \u00b7 Sirul Azhar Umar (right)\nConvicted of murder",
+   "type": "say",
+   "start": 66.13733333333333,
+   "end": 73.68933333333334,
+   "stop": 74.68933333333334
+  },
+  {
+   "scene": "ph_05_razak_at_court",
+   "text": "Razak Baginda is charged with abetting the murder. In 2008, he is acquitted without having to present a defence.",
+   "photo": "broll/05_razak_at_court.jpg",
+   "label": "Abdul Razak Baginda at court\nAcquitted of abetment \u00b7 2008",
+   "type": "say",
+   "start": 74.68933333333334,
+   "end": 83.94800000000001,
+   "stop": 84.84800000000001
+  },
+  {
+   "scene": "ph_06_two_accused_escorted",
+   "text": "In 2009, both officers are sentenced to death.",
+   "photo": "broll/06_two_accused_escorted.jpg",
+   "label": "The two officers, taken to court",
+   "type": "say",
+   "start": 84.84800000000001,
+   "end": 89.09333333333335,
+   "stop": 89.59333333333335
+  },
+  {
+   "scene": "court",
+   "text": "But the court finds no motive.",
+   "sign": "NO MOTIVE",
+   "type": "say",
+   "start": 89.59333333333335,
+   "end": 92.15333333333335,
+   "stop": 93.15333333333335
+  },
+  {
+   "scene": "court",
+   "text": "In 2013, an appeals court sets them free.",
+   "sign": "2013 \u00b7 ACQUITTED",
+   "type": "say",
+   "start": 93.15333333333335,
+   "end": 96.69466666666668,
+   "stop": 97.39466666666668
+  },
+  {
+   "scene": "court",
+   "text": "In 2015, the highest court reverses that. Guilty.",
+   "sign": "2015 \u00b7 GUILTY",
+   "type": "say",
+   "start": 97.39466666666668,
+   "end": 102.17333333333335,
+   "stop": 103.17333333333335
+  },
+  {
+   "scene": "ph_07_sirul_australia",
+   "text": "By then, Sirul has left for Australia. He is held in immigration detention there until 2023. He says he did not kill her.",
+   "photo": "broll/07_sirul_australia.jpg",
+   "label": "Sirul Azhar Umar\nReleased from detention in Australia \u00b7 2023",
+   "type": "say",
+   "start": 103.17333333333335,
+   "end": 112.98666666666668,
+   "stop": 113.98666666666668
+  },
+  {
+   "scene": "ph_08_statutory_declaration",
+   "text": "In 2019, from death row, Azilah makes a sworn statement.",
+   "photo": "broll/08_statutory_declaration.jpg",
+   "label": "Azilah's sworn statement, 2019 \u00b7 An allegation",
+   "type": "say",
+   "start": 113.98666666666668,
+   "end": 118.68,
+   "stop": 119.18
+  },
+  {
+   "scene": "ph_11_nst_front_page",
+   "text": "He claims the order came from Najib Razak, then Deputy Prime Minister, who he says called her a foreign spy. Najib denies it completely.",
+   "photo": "broll/11_nst_front_page.jpg",
+   "label": "Najib Razak\nDenies the allegation \u00b7 Never proven",
+   "type": "say",
+   "start": 119.18,
+   "end": 129.71866666666668,
+   "stop": 130.31866666666667
+  },
+  {
+   "scene": "cell",
+   "text": "No court has ever proven it, and Azilah was refused a retrial.",
+   "type": "say",
+   "start": 130.31866666666667,
+   "end": 135.18266666666668,
+   "stop": 135.9826666666667
+  },
+  {
+   "scene": "cell",
+   "text": "In 2024, his death sentence is changed to forty years in prison.",
+   "sign": "40 YEARS",
+   "type": "say",
+   "start": 135.9826666666667,
+   "end": 141.27333333333337,
+   "stop": 142.37333333333336
+  },
+  {
+   "scene": "sub",
+   "text": "Then there are the submarines.",
+   "type": "say",
+   "start": 142.37333333333336,
+   "end": 144.6986666666667,
+   "stop": 145.2986666666667
+  },
+  {
+   "scene": "sub",
+   "text": "Reports say she had worked as Razak's translator during Malaysia's purchase of two from France.",
+   "type": "say",
+   "start": 145.2986666666667,
+   "end": 151.27200000000002,
+   "stop": 151.77200000000002
+  },
+  {
+   "scene": "sub",
+   "text": "French investigators later charged him over alleged kickbacks, which he denies.",
+   "type": "say",
+   "start": 151.77200000000002,
+   "end": 157.25466666666668,
+   "stop": 157.75466666666668
+  },
+  {
+   "scene": "sub",
+   "text": "No court has ruled that her death was connected.",
+   "type": "say",
+   "start": 157.75466666666668,
+   "end": 161.168,
+   "stop": 162.368
+  },
+  {
+   "scene": "court",
+   "text": "In January 2026, in a civil case brought by her family, the Court of Appeal found Razak liable for conspiracy in her death.",
+   "sign": "2026 \u00b7 CIVILLY LIABLE",
+   "type": "say",
+   "start": 162.368,
+   "end": 171.712,
+   "stop": 172.31199999999998
+  },
+  {
+   "scene": "family",
+   "text": "The family is still fighting over the damages.",
+   "type": "say",
+   "start": 172.31199999999998,
+   "end": 175.7253333333333,
+   "stop": 176.8253333333333
+  },
+  {
+   "scene": "cell",
+   "text": "Two men were convicted.",
+   "v": "two",
+   "type": "say",
+   "start": 176.8253333333333,
+   "end": 178.91599999999997,
+   "stop": 179.51599999999996
+  },
+  {
+   "scene": "end",
+   "text": "But twenty years later, one question has no answer.",
+   "type": "say",
+   "start": 179.51599999999996,
+   "end": 183.33466666666664,
+   "stop": 184.23466666666664
+  },
+  {
+   "scene": "end",
+   "text": "Who wanted her dead, and why?",
+   "type": "say",
+   "start": 184.23466666666664,
+   "end": 186.60266666666664,
+   "stop": 189.40266666666665
+  }
+ ]
+}

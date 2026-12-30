@@ -1,0 +1,324 @@
+{
+ "duration": 160.06799999999993,
+ "items": [
+  {
+   "type": "say",
+   "scene": "forest",
+   "text": "December, twenty twenty-two. A man known online as Eli Dom Mar reportedly walks into a forest.",
+   "start": 0,
+   "end": 7.445333333333333,
+   "stop": 7.995333333333333
+  },
+  {
+   "type": "say",
+   "scene": "forest",
+   "text": "He called himself Elias Samael. He never comes back.",
+   "start": 7.995333333333333,
+   "end": 12.006,
+   "stop": 13.006
+  },
+  {
+   "type": "say",
+   "scene": "phone",
+   "text": "Weeks later, a video appears on his account.",
+   "start": 13.006,
+   "end": 16.099333333333334,
+   "stop": 16.649333333333335
+  },
+  {
+   "type": "say",
+   "scene": "phone",
+   "text": "If you are seeing this, he says, I am dead.",
+   "start": 16.649333333333335,
+   "end": 19.700000000000003,
+   "stop": 21.0
+  },
+  {
+   "type": "say",
+   "scene": "dig",
+   "text": "It began with a fence post.",
+   "start": 21.0,
+   "end": 23.368,
+   "stop": 23.918
+  },
+  {
+   "type": "say",
+   "scene": "dig",
+   "text": "While digging, Elias said, he struck a metal box.",
+   "start": 23.918,
+   "end": 27.480666666666664,
+   "stop": 29.030666666666665,
+   "strike": 26.730666666666664
+  },
+  {
+   "type": "say",
+   "scene": "box",
+   "text": "Inside were an amulet, a book in Latin, and a warning.",
+   "start": 29.030666666666665,
+   "end": 33.019999999999996,
+   "stop": 33.57
+  },
+  {
+   "type": "say",
+   "scene": "box",
+   "text": "Once you start reading, you must finish.",
+   "start": 33.57,
+   "end": 36.343333333333334,
+   "stop": 37.24333333333333
+  },
+  {
+   "type": "say",
+   "scene": "box",
+   "text": "He did not believe any of it. He read it to the end.",
+   "start": 37.24333333333333,
+   "end": 40.955333333333336,
+   "stop": 41.95533333333333
+  },
+  {
+   "type": "say",
+   "scene": "room",
+   "text": "Then came the visitor.",
+   "start": 41.95533333333333,
+   "end": 43.89666666666666,
+   "stop": 44.44666666666666
+  },
+  {
+   "type": "say",
+   "scene": "room",
+   "text": "In the corner of his room. Watching.",
+   "start": 44.44666666666666,
+   "end": 47.30533333333332,
+   "stop": 48.505333333333326
+  },
+  {
+   "type": "say",
+   "scene": "altar",
+   "text": "Soon he was filming rituals at his own altar.",
+   "start": 48.505333333333326,
+   "end": 52.11066666666666,
+   "stop": 52.66066666666666
+  },
+  {
+   "type": "say",
+   "scene": "altar",
+   "text": "Tall candles, and a crucifix turned upside down.",
+   "start": 52.66066666666666,
+   "end": 56.30866666666666,
+   "stop": 57.508666666666656
+  },
+  {
+   "type": "say",
+   "scene": "hotel",
+   "text": "So he started recording.",
+   "start": 57.508666666666656,
+   "end": 59.57799999999999,
+   "stop": 60.127999999999986
+  },
+  {
+   "type": "say",
+   "scene": "hotel",
+   "text": "On night shifts as a hotel security guard, he filmed things moving on their own.",
+   "start": 60.127999999999986,
+   "end": 65.78133333333332,
+   "stop": 66.68133333333331
+  },
+  {
+   "type": "say",
+   "scene": "walk",
+   "text": "One night, loud banging. He went to look.",
+   "start": 66.68133333333331,
+   "end": 69.62533333333332,
+   "stop": 70.02533333333331
+  },
+  {
+   "type": "clip",
+   "group": "A",
+   "dir": "frames/v0",
+   "size": [
+    760,
+    1062
+   ],
+   "frames": 304,
+   "text": "",
+   "start": 70.02533333333331,
+   "end": 70.02533333333331,
+   "stop": 80.1253333333333,
+   "lines": [
+    [
+     "\"What is that? God...\"",
+     74.8253333333333,
+     76.42533333333331
+    ],
+    [
+     "\"Holy God, no!\"",
+     76.72533333333331,
+     78.22533333333331
+    ],
+    [
+     "\"My God, no!\"",
+     78.52533333333331,
+     79.72533333333331
+    ]
+   ]
+  },
+  {
+   "type": "say",
+   "scene": "watch",
+   "text": "In the full video, Elias is panting, out of breath and terrified.",
+   "start": 80.1253333333333,
+   "end": 84.69066666666663,
+   "stop": 85.24066666666664
+  },
+  {
+   "type": "say",
+   "scene": "watch",
+   "text": "But then he went back, and left his phone to record the area.",
+   "start": 85.24066666666664,
+   "end": 89.18733333333331,
+   "stop": 89.8873333333333
+  },
+  {
+   "type": "clip",
+   "group": "B",
+   "dir": "frames/v1",
+   "size": [
+    716,
+    1193
+   ],
+   "frames": 225,
+   "text": "Look above the door frame.",
+   "start": 89.8873333333333,
+   "end": 92.8873333333333,
+   "stop": 97.3873333333333
+  },
+  {
+   "type": "clip",
+   "group": "B",
+   "dir": "frames/v2",
+   "size": [
+    716,
+    1193
+   ],
+   "frames": 180,
+   "text": "",
+   "start": 97.3873333333333,
+   "end": 97.3873333333333,
+   "stop": 103.3873333333333
+  },
+  {
+   "type": "clip",
+   "group": "B",
+   "dir": "frames/v3",
+   "size": [
+    716,
+    1193
+   ],
+   "frames": 255,
+   "text": "",
+   "start": 103.3873333333333,
+   "end": 103.3873333333333,
+   "stop": 111.8873333333333,
+   "lines": [
+    [
+     "The original footage is ten minutes long, and uncut.",
+     103.6873333333333,
+     107.54866666666663
+    ],
+    [
+     "What you can make out seems to be a dark, demon-like figure, peeking through the wall.",
+     108.14866666666663,
+     113.65266666666663
+    ],
+    [
+     "Of everything he documented, this is by far the most chilling.",
+     114.25266666666663,
+     118.5833333333333
+    ]
+   ]
+  },
+  {
+   "type": "clip",
+   "group": "B",
+   "dir": "frames/v4",
+   "size": [
+    716,
+    1193
+   ],
+   "frames": 103,
+   "text": "",
+   "start": 111.8873333333333,
+   "end": 111.8873333333333,
+   "stop": 115.2873333333333
+  },
+  {
+   "type": "clip",
+   "group": "B",
+   "dir": "frames/v5",
+   "size": [
+    716,
+    1193
+   ],
+   "frames": 135,
+   "text": "",
+   "start": 115.2873333333333,
+   "end": 115.2873333333333,
+   "stop": 119.7873333333333
+  },
+  {
+   "type": "say",
+   "scene": "comments",
+   "text": "In the comments, opinions are mixed.",
+   "start": 119.7873333333333,
+   "end": 122.51799999999996,
+   "stop": 123.06799999999996
+  },
+  {
+   "type": "say",
+   "scene": "comments",
+   "text": "Some say one should never invoke or perform rituals.",
+   "start": 123.06799999999996,
+   "end": 126.97199999999995,
+   "stop": 127.52199999999995
+  },
+  {
+   "type": "say",
+   "scene": "comments",
+   "text": "He got what he wanted, then kept telling the demon to go away.",
+   "start": 127.52199999999995,
+   "end": 131.63933333333327,
+   "stop": 132.18933333333328
+  },
+  {
+   "type": "say",
+   "scene": "comments",
+   "text": "Some say this is the most terrifying paranormal case they have ever watched.",
+   "start": 132.18933333333328,
+   "end": 137.2026666666666,
+   "stop": 138.2026666666666
+  },
+  {
+   "type": "say",
+   "scene": "end1",
+   "text": "Elias reportedly went back into that forest. And then, he was gone.",
+   "start": 138.2026666666666,
+   "end": 143.55733333333328,
+   "stop": 144.75733333333326
+  },
+  {
+   "type": "say",
+   "scene": "end2",
+   "text": "He was reportedly found ten days after he went missing.",
+   "start": 144.75733333333326,
+   "end": 148.66133333333326,
+   "stop": 149.46133333333327
+  },
+  {
+   "type": "say",
+   "scene": "end2",
+   "text": "Although his death has no confirmation online, this is one of Mexico's most haunting paranormal cases caught on tape.",
+   "start": 149.46133333333327,
+   "end": 157.56799999999993,
+   "stop": 160.06799999999993
+  }
+ ]
+}

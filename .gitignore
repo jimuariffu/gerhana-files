@@ -1,0 +1,14 @@
+node_modules/
+models/
+broll/
+assets/private/
+*.glb
+*.mp4
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+!assets/logo.png
+!.claude/skills/mystery-channel/template/watermark.png
+__pycache__/

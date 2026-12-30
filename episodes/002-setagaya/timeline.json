@@ -1,0 +1,245 @@
+{
+ "duration": 178.65333333333336,
+ "items": [
+  {
+   "type": "say",
+   "scene": "freezer",
+   "text": "He had just killed a family of four. Then he opened their freezer, and ate their ice cream.",
+   "start": 0,
+   "end": 6.357333333333333,
+   "stop": 7.257333333333333
+  },
+  {
+   "type": "say",
+   "scene": "globe",
+   "text": "Tokyo, Japan. The thirtieth of December, two thousand.",
+   "start": 7.257333333333333,
+   "end": 11.780000000000001,
+   "stop": 12.88
+  },
+  {
+   "type": "say",
+   "scene": "home",
+   "text": "The Miyazawa family is at home.",
+   "start": 12.88,
+   "end": 15.589333333333334,
+   "stop": 15.989333333333335
+  },
+  {
+   "type": "say",
+   "scene": "home",
+   "text": "Mikio, Yasuko, and their children, Niina, eight, and Rei, six.",
+   "start": 15.989333333333335,
+   "end": 20.405333333333335,
+   "stop": 21.205333333333336
+  },
+  {
+   "type": "say",
+   "scene": "climb",
+   "text": "Behind the house is a park. And above it, a small bathroom window.",
+   "start": 21.205333333333336,
+   "end": 26.176000000000002,
+   "stop": 26.676000000000002
+  },
+  {
+   "type": "say",
+   "scene": "climb",
+   "text": "Some time before midnight, a man climbs through it.",
+   "start": 26.676000000000002,
+   "end": 30.324,
+   "stop": 31.124000000000002
+  },
+  {
+   "type": "say",
+   "scene": "lights",
+   "text": "None of the four survive.",
+   "start": 31.124000000000002,
+   "end": 33.449333333333335,
+   "stop": 34.74933333333333
+  },
+  {
+   "type": "say",
+   "scene": "bunk",
+   "text": "Rei, six, is strangled in his bed.",
+   "start": 34.74933333333333,
+   "end": 37.586666666666666,
+   "stop": 38.486666666666665
+  },
+  {
+   "type": "say",
+   "scene": "stairs",
+   "text": "His father, Mikio, is stabbed at the foot of the stairs. The killer's knife breaks during the attacks.",
+   "start": 38.486666666666665,
+   "end": 45.50533333333333,
+   "stop": 46.40533333333333
+  },
+  {
+   "type": "say",
+   "scene": "loft",
+   "text": "Yasuko and eight-year-old Niina are in the loft. He attacks them with the broken blade, then takes a knife from their own kitchen.",
+   "start": 46.40533333333333,
+   "end": 55.42933333333333,
+   "stop": 56.629333333333335
+  },
+  {
+   "type": "say",
+   "scene": "lights",
+   "text": "And then, he does not run.",
+   "start": 56.629333333333335,
+   "end": 58.86933333333334,
+   "stop": 60.269333333333336
+  },
+  {
+   "type": "say",
+   "scene": "eat",
+   "text": "He drinks their tea.",
+   "start": 60.269333333333336,
+   "end": 62.08266666666667,
+   "stop": 62.48266666666667
+  },
+  {
+   "type": "say",
+   "scene": "eat",
+   "text": "He eats four cups of ice cream, squeezing them straight into his mouth.",
+   "start": 62.48266666666667,
+   "end": 67.09066666666666,
+   "stop": 67.79066666666667
+  },
+  {
+   "type": "say",
+   "scene": "kit",
+   "text": "He uses their toilet. He treats his cut hand with their first aid kit.",
+   "start": 67.79066666666667,
+   "end": 72.82533333333333,
+   "stop": 73.42533333333333
+  },
+  {
+   "type": "say",
+   "scene": "desk",
+   "text": "He goes through their drawers. And after one in the morning, he sits down at their computer.",
+   "start": 73.42533333333333,
+   "end": 79.29199999999999,
+   "stop": 80.29199999999999
+  },
+  {
+   "type": "say",
+   "scene": "door",
+   "text": "The next morning, Yasuko's mother, who lives next door, lets herself in.",
+   "start": 80.29199999999999,
+   "end": 85.17733333333332,
+   "stop": 86.07733333333333
+  },
+  {
+   "type": "say",
+   "scene": "empty",
+   "text": "Inside, she finds a horrifying scene. But the man who did it is gone.",
+   "start": 86.07733333333333,
+   "end": 91.19733333333333,
+   "stop": 91.99733333333333
+  },
+  {
+   "type": "say",
+   "scene": "empty",
+   "text": "He has left almost everything behind.",
+   "start": 91.99733333333333,
+   "end": 94.96266666666666,
+   "stop": 95.56266666666666
+  },
+  {
+   "type": "say",
+   "scene": "items",
+   "text": "His knife. His shirt. His jacket, his scarf, his bag. His fingerprints. His blood.",
+   "start": 95.56266666666666,
+   "end": 101.49333333333333,
+   "stop": 102.39333333333333
+  },
+  {
+   "type": "say",
+   "scene": "sand",
+   "text": "Inside the bag, investigators reportedly found sand from a desert in California.",
+   "start": 102.39333333333333,
+   "end": 108.23866666666666,
+   "stop": 109.03866666666666
+  },
+  {
+   "type": "say",
+   "scene": "dna",
+   "text": "Police have his DNA. They have checked it, and his prints, against millions of records.",
+   "start": 109.03866666666666,
+   "end": 114.62799999999999,
+   "stop": 115.12799999999999
+  },
+  {
+   "type": "say",
+   "scene": "dna",
+   "text": "Not one match.",
+   "start": 115.12799999999999,
+   "end": 116.74933333333333,
+   "stop": 118.04933333333332
+  },
+  {
+   "type": "say",
+   "scene": "who",
+   "text": "So who was he? His DNA says male, with mixed ancestry somewhere in his family line.",
+   "start": 118.04933333333332,
+   "end": 124.51333333333332,
+   "stop": 125.11333333333332
+  },
+  {
+   "type": "say",
+   "scene": "who",
+   "text": "In 2018, police said he may have been as young as fifteen to twenty-two. Newer DNA analysis reportedly puts him in his thirties.",
+   "start": 125.11333333333332,
+   "end": 134.73466666666664,
+   "stop": 135.63466666666665
+  },
+  {
+   "type": "say",
+   "scene": "skate",
+   "text": "One theory is a grudge. The father had reportedly complained about noise from skaters in the park. It led nowhere.",
+   "start": 135.63466666666665,
+   "end": 143.57066666666665,
+   "stop": 144.37066666666666
+  },
+  {
+   "type": "say",
+   "scene": "money",
+   "text": "Another is money. The family had been paid to make way for the park, but much of their cash and valuables were left behind.",
+   "start": 144.37066666666666,
+   "end": 152.56266666666667,
+   "stop": 153.36266666666668
+  },
+  {
+   "type": "say",
+   "scene": "hired",
+   "text": "A journalist has claimed it was a hired killer from overseas. Police have never backed that.",
+   "start": 153.36266666666668,
+   "end": 159.80533333333335,
+   "stop": 160.60533333333336
+  },
+  {
+   "type": "say",
+   "scene": "noname",
+   "text": "Not one theory has put a name to him.",
+   "start": 160.60533333333336,
+   "end": 163.54933333333335,
+   "stop": 164.84933333333336
+  },
+  {
+   "type": "say",
+   "scene": "today",
+   "text": "Twenty-six years later, police are still asking for help. The reward is twenty million yen.",
+   "start": 164.84933333333336,
+   "end": 171.24933333333337,
+   "stop": 172.14933333333337
+  },
+  {
+   "type": "say",
+   "scene": "crowd",
+   "text": "Somewhere, the man who stayed for ice cream may still be alive.",
+   "start": 172.14933333333337,
+   "end": 176.05333333333337,
+   "stop": 178.65333333333336
+  }
+ ]
+}
