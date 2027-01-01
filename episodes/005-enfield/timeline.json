@@ -1,0 +1,307 @@
+{
+ "duration": 136.57552083333334,
+ "items": [
+  {
+   "scene": "corner",
+   "text": "\u201cJust before I died, I went blind.\u201d",
+   "sign": "RECONSTRUCTION",
+   "type": "say",
+   "start": 0,
+   "end": 3.9234166666666668,
+   "stop": 4.823416666666667,
+   "bill": true
+  },
+  {
+   "scene": "corner2",
+   "text": "That was a gruff old man's voice.",
+   "type": "say",
+   "start": 4.823416666666667,
+   "end": 7.490083333333333,
+   "stop": 7.990083333333333,
+   "bill": false
+  },
+  {
+   "scene": "stand",
+   "text": "It was reportedly coming from an 11-year-old girl.",
+   "type": "say",
+   "start": 7.990083333333333,
+   "end": 11.723416666666665,
+   "stop": 12.823416666666665,
+   "bill": false
+  },
+  {
+   "scene": "globe",
+   "text": "Enfield, north London. August, 1977.",
+   "type": "say",
+   "start": 12.823416666666665,
+   "end": 17.58075,
+   "stop": 18.58075,
+   "bill": false
+  },
+  {
+   "scene": "house",
+   "text": "Peggy Hodgson was raising four children",
+   "type": "say",
+   "start": 18.58075,
+   "end": 21.823416666666667,
+   "stop": 21.873416666666667,
+   "bill": false
+  },
+  {
+   "scene": "family",
+   "text": "in a small council house.",
+   "type": "say",
+   "start": 21.873416666666667,
+   "end": 24.19875,
+   "stop": 24.89875,
+   "bill": false
+  },
+  {
+   "scene": "knocks",
+   "text": "Her children said there were knocks,",
+   "type": "say",
+   "start": 24.89875,
+   "end": 27.437416666666667,
+   "stop": 27.587416666666666,
+   "bill": false
+  },
+  {
+   "scene": "drawers",
+   "text": "and furniture moving.",
+   "type": "say",
+   "start": 27.587416666666666,
+   "end": 29.52875,
+   "stop": 30.32875,
+   "bill": false
+  },
+  {
+   "scene": "police",
+   "text": "So she called the police.",
+   "type": "say",
+   "start": 30.32875,
+   "end": 32.29141666666666,
+   "stop": 33.19141666666666,
+   "bill": false
+  },
+  {
+   "scene": "chair",
+   "text": "One officer reported seeing a chair wobble and slide across the floor.",
+   "type": "say",
+   "start": 33.19141666666666,
+   "end": 38.22608333333333,
+   "stop": 38.72608333333333,
+   "bill": false
+  },
+  {
+   "scene": "officer",
+   "text": "She could not find a cause.",
+   "type": "say",
+   "start": 38.72608333333333,
+   "end": 40.96608333333333,
+   "stop": 41.86608333333333,
+   "bill": false
+  },
+  {
+   "scene": "pair",
+   "text": "Two investigators moved in on the case: Maurice Grosse and Guy Lyon Playfair.",
+   "type": "say",
+   "start": 41.86608333333333,
+   "end": 47.732749999999996,
+   "stop": 48.632749999999994,
+   "bill": false
+  },
+  {
+   "scene": "thrown",
+   "text": "Things were reportedly thrown.",
+   "type": "say",
+   "start": 48.632749999999994,
+   "end": 51.15008333333333,
+   "stop": 51.75008333333333,
+   "bill": false
+  },
+  {
+   "scene": "float",
+   "text": "And a camera caught young Janet in mid-air above her bed.",
+   "type": "say",
+   "start": 51.75008333333333,
+   "end": 55.78208333333333,
+   "stop": 57.08208333333333,
+   "bill": false
+  },
+  {
+   "scene": "voice",
+   "text": "Then came the voice.",
+   "type": "say",
+   "start": 57.08208333333333,
+   "end": 58.98074999999999,
+   "stop": 59.48074999999999,
+   "bill": false
+  },
+  {
+   "scene": "shadow",
+   "text": "It called itself Bill.",
+   "sign": "BILL",
+   "type": "say",
+   "start": 59.48074999999999,
+   "end": 61.50741666666666,
+   "stop": 62.407416666666656,
+   "bill": false
+  },
+  {
+   "scene": "tape",
+   "text": "\u201cJust before I died, I went blind, and then I had a haemorrhage, and I fell asleep,",
+   "sign": "RECONSTRUCTION",
+   "type": "say",
+   "start": 62.407416666666656,
+   "end": 69.39741666666666,
+   "stop": 69.49741666666665,
+   "bill": true
+  },
+  {
+   "scene": "corner",
+   "text": "and I died in the chair in the corner downstairs.\u201d",
+   "sign": "RECONSTRUCTION",
+   "type": "say",
+   "start": 69.49741666666665,
+   "end": 73.38752083333331,
+   "stop": 74.78752083333332,
+   "bill": true
+  },
+  {
+   "scene": "door",
+   "text": "Later, a man came forward.",
+   "type": "say",
+   "start": 74.78752083333332,
+   "end": 77.19818749999999,
+   "stop": 77.69818749999999,
+   "bill": false
+  },
+  {
+   "scene": "son",
+   "text": "He said the voice was describing his father, Bill Wilkins,",
+   "type": "say",
+   "start": 77.69818749999999,
+   "end": 81.73018749999999,
+   "stop": 81.88018749999999,
+   "bill": false
+  },
+  {
+   "scene": "corner2",
+   "text": "who had died in that house.",
+   "type": "say",
+   "start": 81.88018749999999,
+   "end": 84.0561875,
+   "stop": 85.15618749999999,
+   "bill": false
+  },
+  {
+   "scene": "cinema",
+   "text": "If you've seen The Conjuring 2, you'd think Ed and Lorraine Warren led the fight.",
+   "type": "say",
+   "start": 85.15618749999999,
+   "end": 90.38285416666665,
+   "stop": 90.98285416666664,
+   "bill": false
+  },
+  {
+   "scene": "warrens",
+   "text": "Playfair said they turned up uninvited,",
+   "type": "say",
+   "start": 90.98285416666664,
+   "end": 93.92685416666664,
+   "stop": 94.07685416666665,
+   "bill": false
+  },
+  {
+   "scene": "money",
+   "text": "and that Ed Warren talked about making money from the case.",
+   "type": "say",
+   "start": 94.07685416666665,
+   "end": 97.89552083333332,
+   "stop": 98.99552083333332,
+   "bill": false
+  },
+  {
+   "scene": "doubt",
+   "text": "But not everyone believed it.",
+   "type": "say",
+   "start": 98.99552083333332,
+   "end": 101.42752083333332,
+   "stop": 102.12752083333332,
+   "bill": false
+  },
+  {
+   "scene": "throat",
+   "text": "Sceptics said the voice was a trick of the throat,",
+   "type": "say",
+   "start": 102.12752083333332,
+   "end": 105.4341875,
+   "stop": 105.6341875,
+   "bill": false
+  },
+  {
+   "scene": "jump",
+   "text": "and the floating girl was simply jumping.",
+   "type": "say",
+   "start": 105.6341875,
+   "end": 108.53552083333332,
+   "stop": 109.43552083333333,
+   "bill": false
+  },
+  {
+   "scene": "spoon",
+   "text": "A camera reportedly caught Janet bending spoons.",
+   "type": "say",
+   "start": 109.43552083333333,
+   "end": 113.01952083333333,
+   "stop": 113.81952083333333,
+   "bill": false
+  },
+  {
+   "scene": "alone",
+   "text": "And Janet herself later admitted that some of it was faked.",
+   "type": "say",
+   "start": 113.81952083333333,
+   "end": 117.9581875,
+   "stop": 118.8581875,
+   "bill": false
+  },
+  {
+   "scene": "howmuch",
+   "text": "How much? About 2%, she said.",
+   "sign": "2%",
+   "type": "say",
+   "start": 118.8581875,
+   "end": 121.82352083333333,
+   "stop": 122.92352083333333,
+   "bill": false
+  },
+  {
+   "scene": "end",
+   "text": "So what was the other 98%?",
+   "type": "say",
+   "start": 122.92352083333333,
+   "end": 125.41952083333332,
+   "stop": 126.61952083333333,
+   "bill": false
+  },
+  {
+   "scene": "corner2",
+   "text": "By 1979, it had mostly gone quiet.",
+   "type": "say",
+   "start": 126.61952083333333,
+   "end": 130.5021875,
+   "stop": 131.0021875,
+   "bill": false
+  },
+  {
+   "scene": "corner2",
+   "text": "No one ever proved what it was.",
+   "type": "say",
+   "start": 131.0021875,
+   "end": 133.77552083333333,
+   "stop": 136.57552083333334,
+   "bill": false
+  }
+ ]
+}
